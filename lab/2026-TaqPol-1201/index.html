@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>[실습05] His-SUMO-Taq DNA polymerase 발현 및 Ni-NTA 정제 분석</title>
+    <title>[실습] His-SUMO-Taq DNA polymerase 발현 및 Ni-NTA 정제 분석</title>
     <style>
         body {
             max-width: 800px;
@@ -85,4 +85,41 @@
     <ol>
         <li><strong>Bradford 단백질 정량:</strong> 시료 10 µL와 Bradford 시약 200 µL를 혼합해 595 nm 흡광도를 측정하고 BSA 표준곡선(기울기 0.0003 OD per µg/mL)으로 환산했습니다.</li>
         <li><strong>PCR 희석법 활성 측정:</strong> 시료를 10배씩 단계 희석(원액~10<sup>-4</sup>)하여 25 µL 반응(25 cycle)을 수행하고, 목표 밴드가 검출되는 최대 희석배수를 상대 활성 단위(RU/mL)로 정의했습니다.</li>
-        <li><strong>SDS-PAGE 순도 확인:</strong> 12% 겔에 마커, FT, t12, t11, t8, t5, t3, 조효소액을 로딩하여 전기영동 및 염색 후 예상 분자량(약 105~110 kDa) 밴드를 확인했습니다
+        <li><strong>SDS-PAGE 순도 확인:</strong> 12% 겔에 마커, FT, t12, t11, t8, t5, t3, 조효소액을 로딩하여 전기영동 및 염색 후 예상 분자량(약 105~110 kDa) 밴드를 확인했습니다.</li>
+    </ol>
+
+    <h3>3. 결과 및 고찰 (Results & Discussion)</h3>
+
+    <h4>① Bradford 정량 및 Ni-NTA 용출 프로파일</h4>
+    <ul>
+        <li><strong>조효소액(로딩 시료):</strong> OD<sub>595</sub> = 0.629, 농도 0.324 mg/mL (20 mL 기준 총 단백질 <strong>6.48 mg</strong>)</li>
+        <li><strong>30 mM 이미다졸 세척(튜브 1~10):</strong> 튜브 1~5에서 다량의 단백질이 용출(튜브 3 최고점: OD<sub>595</sub> = 0.108, <strong>361.7 µg/mL</strong>)되었으며, 구간 총 단백질은 <strong>2.17 mg (33.5%)</strong>이었습니다.</li>
+        <li><strong>250 mM 이미다졸 용출(튜브 11~20):</strong> 튜브 12에서 뚜렷한 단일 용출 피크(OD<sub>595</sub> = 0.077, <strong>258.3 µg/mL</strong>)가 관찰되었으며, 구간 총 단백질은 <strong>0.43 mg (6.6%)</strong>이었습니다.</li>
+        <li><strong>통과액(FT, 추정치):</strong> 물질수지(로딩량 - 세척·용출량 합) 기준 <strong>3.88 mg (59.9%)</strong>으로 산출되었습니다.</li>
+    </ul>
+
+    <h4>② 단계별 Purification Table 요약 (PCR 희석법 및 정량 통합)</h4>
+    <ul>
+        <li><strong>조효소액 (20 mL):</strong> 농도 0.324 mg/mL | 총 단백질 6.48 mg | 활성 10<sup>2</sup> RU/mL | 총 활성 2,000 RU | 비활성 <strong>309 RU/mg</strong> | 수율 100% | 정제 배수 <strong>1.0배</strong></li>
+        <li><strong>FT 통과액 (20 mL, 추정):</strong> 농도 0.194 mg/mL | 총 단백질 3.88 mg | 활성 10<sup>1</sup> RU/mL | 총 활성 200 RU | 비활성 <strong>52 RU/mg</strong> | 수율 10% | 정제 배수 <strong>0.17배</strong></li>
+        <li><strong>t3 (30 mM 세척, 1 mL):</strong> 농도 0.362 mg/mL | 총 단백질 0.362 mg | 활성 ≥10<sup>1</sup> RU/mL | 총 활성 ≥10 RU | 비활성 <strong>≥28 RU/mg</strong> | 수율 ≥0.5% | 정제 배수 <strong>≥0.09배</strong></li>
+        <li><strong>t8 (30 mM 세척, 1 mL):</strong> 농도 0.142 mg/mL | 총 단백질 0.142 mg | 활성 10<sup>1</sup> RU/mL | 총 활성 10 RU | 비활성 <strong>70 RU/mg</strong> | 수율 0.5% | 정제 배수 <strong>0.23배</strong></li>
+        <li><strong>t12 (250 mM 용출, 1 mL):</strong> 농도 0.258 mg/mL | 총 단백질 0.258 mg | 활성 10<sup>2</sup> RU/mL | 총 활성 100 RU | 비활성 <strong>387 RU/mg</strong> | 수율 5% | 정제 배수 <strong>1.25배</strong></li>
+    </ul>
+
+    <h4>③ SDS-PAGE 밴드 분석</h4>
+    <p><strong>[1] 목표 단백질 크기 확인</strong><br>
+- 조효소액 및 t3, t5, t8, t11 레인 상단에서 His-SUMO-Taq의 예상 크기인 <strong>약 105~110 kDa</strong> 위치에 진한 단일 주밴드가 확인되었습니다.</p>
+
+    <p><strong>[2] 열처리 효과 및 레인별 특이사항</strong><br>
+- 조효소액 단계에서 이미 잡밴드가 적고 목표 밴드가 뚜렷하게 관찰되어 75°C 열처리가 숙주 단백질 제거에 매우 효과적이었음을 보여주었습니다.<br>
+- t12 레인은 Bradford 정량(0.258 mg/mL)과 PCR 활성(10<sup>2</sup> RU/mL)이 높았음에도 겔 상 밴드가 약하게 나타났는데, 이는 전기영동 시 시료 로딩 오차에 기인한 것으로 판단됩니다.</p>
+
+    <h4>④ 결과 해석 및 고찰 (Discussion)</h4>
+    <p>최고 활성 용출 분획인 <strong>t12의 비활성은 387 RU/mg</strong>으로 조효소액(309 RU/mg) 대비 <strong>1.25배</strong> 증가하는 데 그쳤습니다. 이는 75°C 열처리 단계에서 이미 대다수의 숙주 불순물 단백질이 제거되어 조효소액의 초기 순도가 높았기 때문이며, 10배 단위 희석 측정법의 오차 범위를 고려할 때 순도 향상은 SDS-PAGE 밴드 양상으로 해석하는 것이 타당합니다. 한편, 30 mM 세척 분획(t3, t8)에서도 목표 밴드와 PCR 활성이 검출된 원인은 ① 30 mM 이미다졸 농도가 His-SUMO-Taq의 결합을 일부 해리시킬 만큼 높았거나, ② 1 mL 레진 용량(약 5~10 mg/mL) 상한에 근접한 6.48 mg 로딩 및 빠른 유속으로 결합 효율이 저하되었기 때문으로 분석됩니다. 향후 세척 단계의 이미다졸 농도를 <strong>10~20 mM</strong>로 낮추고 로딩량과 유속을 조절한다면 정제 수율과 회수율을 한층 개선할 수 있을 것입니다.</p>
+
+    <hr style="border: 0; border-top: 1px solid #222222; margin: 40px 0 20px 0;">
+    <p style="text-align: center;"><a href="../../" style="color: #000000; font-weight: bold; text-decoration: none;">메인 포트폴리오로 돌아가기</a></p>
+
+</body>
+</html>
